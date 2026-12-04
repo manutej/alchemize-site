@@ -1,0 +1,8 @@
+{
+  "name": "alchemize-site",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@vercel/functions": "^3.12.1"
+  }
+}
